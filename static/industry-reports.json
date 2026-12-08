@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-08",
+  "reports": [
+    {
+      "id": "oecd-health-at-a-glance-2025",
+      "title": "健康概览2025：OECD指标",
+      "original": "Health at a Glance 2025: OECD Indicators",
+      "institution": "OECD",
+      "region": "OECD成员国",
+      "date": "2025-11-13",
+      "type": "官方统计与比较报告",
+      "topics": [
+        "trends",
+        "strategy"
+      ],
+      "grade": "S（初评）",
+      "basis": "官方国家统计与跨国指标比较；需按指标核对定义",
+      "period": "各指标统计年不同",
+      "method": "38个OECD成员国等的国家统计，具体口径见读者指南",
+      "summary": "从跨国卫生系统指标观察预防、初级卫生服务、筛查与健康结果。",
+      "data": "2023年预防支出约占卫生总支出的3%；初级卫生服务约14%。",
+      "locator": "Executive summary；Health expenditure on prevention and primary healthcare；页码待核",
+      "limits": "国家统计口径与年份存在差异；不能推算中国体检市场规模。",
+      "application": "用于卫生资源配置与预防服务方向的战略参考，不作为新增体检项目的临床依据。",
+      "url": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report.html",
+      "source": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/executive-summary_08b42a36.html",
+      "doi": "10.1787/8f9e3f98-en",
+      "access": "官方在线全文入口；已核验摘要和相关章节信息，未逐页精读",
+      "verified": "2026-12-08",
+      "priority": "优先",
+      "reading": "比较预防支出时需先区分统计口径；对本院的启示是先建立筛查到随访的过程和结果指标，再评估资源投入。"
+    },
+    {
+      "id": "mhi-thriving-workplaces-2025",
+      "title": "繁荣职场：雇主如何提升生产力并改善生活",
+      "original": "Thriving workplaces: How employers can improve productivity and change lives",
+      "institution": "McKinsey Health Institute / World Economic Forum",
+      "region": "全球",
+      "date": "2025-01-16",
+      "type": "行业研究与经济模型",
+      "topics": [
+        "corporate",
+        "strategy",
+        "translation"
+      ],
+      "grade": "A（初评）",
+      "basis": "跨国调查及模型研究；预测不是实际ROI",
+      "period": "多来源，详见原报告",
+      "method": "全球超过3万名员工调查，结合经济模型及研究综述",
+      "summary": "关注员工整体健康的经济价值、个体与组织干预和成效衡量。",
+      "data": "模型估算全球潜在经济价值3.7–11.7万亿美元；并非已实现收入。",
+      "locator": "第1章：The case for investing in employee health；原文网页，页码待核",
+      "limits": "自报调查与模型假设限制因果推断；全球价值不能直接用于单个医院或学校ROI。",
+      "application": "团检服务可试点建立基线、风险分层、随访完成率、干预效果与客户反馈指标。",
+      "url": "https://www.mckinsey.com/mhi/our-insights/thriving-workplaces-how-employers-can-improve-productivity-and-change-lives",
+      "access": "官方在线全文入口；已核验报告关键段落，未逐页精读",
+      "verified": "2026-12-08",
+      "priority": "优先",
+      "reading": "优先研究其从基线、试点到绩效衡量的实施框架。避免以全球估计替代本院实测结果。"
+    },
+    {
+      "id": "mhi-health-of-nations-2026",
+      "title": "国家健康：更好的健康，更强的经济",
+      "original": "The health of nations: Stronger health, stronger economies",
+      "institution": "McKinsey Health Institute",
+      "region": "全球",
+      "date": "2026-02-17",
+      "type": "健康经济学情景模型",
+      "topics": [
+        "trends",
+        "strategy",
+        "translation"
+      ],
+      "grade": "A（初评）",
+      "basis": "以GBD等数据为基础的情景建模，需审查假设",
+      "period": "历史及2050年情景",
+      "method": "疾病负担、有效干预覆盖和经济影响建模",
+      "summary": "讨论扩大有效且具有成本效益的预防与医疗干预对健康寿命及经济的潜在影响。",
+      "data": "模型估计到2050年可产生每年12.5万亿美元额外经济价值；属于情景预测。",
+      "locator": "At a glance；原文网页，页码待核",
+      "limits": "结果依赖干预覆盖率、成本及经济假设；不能外推到单一体检服务。",
+      "application": "用于论证长期预防投入的方向；具体体检项目应另依据临床指南，实施成效需本地试点。",
+      "url": "https://www.mckinsey.com/mhi/our-insights/the-health-of-nations-stronger-health-stronger-economies",
+      "access": "官方在线全文入口；已核验报告概览，未逐页精读",
+      "verified": "2026-12-08",
+      "priority": "优先",
+      "reading": "区分健康寿命、疾病负担和经济产出。将健康管理效益设计成可观察的指标，而不是直接套用宏观收益。"
+    }
+  ]
+}
