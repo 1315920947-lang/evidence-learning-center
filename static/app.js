@@ -267,7 +267,8 @@ function renderHome() {
     <div class="actions">${btn("今日研修", "navigate('today')", "btn secondary")}
       ${btn("历史课程", "navigate('archive')", "btn secondary")}
       ${btn("体检病例精读库", "navigate('readings')", "btn secondary")}
-      ${btn("循证指南与应用", "navigate('evidence')", "btn secondary")}</div>
+      ${btn("循证指南与应用", "navigate('evidence')", "btn secondary")}
+      ${btn("全球行业研究中心", "navigate('industry')", "btn secondary")}</div>
   </section>
   <section aria-labelledby="topic-title">
     <div class="home-topic-heading"><h2 id="topic-title" tabindex="-1">体检常见问题</h2>
@@ -328,6 +329,8 @@ function render() {
   }
   if (state.page === "home") {
     renderHome();
+  } else if (state.page === "industry") {
+    renderIndustry();
   } else if (state.page === "evidence") {
     renderEvidenceCatalog();
   } else if (state.page === "readings") {
